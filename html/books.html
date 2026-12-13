@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books - BookVerse</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>📚 BookVerse</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/html/index.html">Home</a></li>
+                <li><a href="/html/books.html">Books</a></li>
+                <li><a href="/html/reader.html">Reader</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button id="themeToggle">🌙</button>
+                <div class="cart" onclick="openCart()">
+                    🛒 <span id="cartcount">0</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <section class="books-page">
+        <div class="page-layout">
+            <div class="sidebar">
+                <h2>Explore Books</h2>
+                <div class="categories">
+                    <button onclick="filterBooks('All')">All</button>
+                    <button onclick="filterBooks('Fiction')">Fiction</button>
+                    <button onclick="filterBooks('Motivation')">Motivation</button>
+                    <button onclick="filterBooks('Kids')">Kids</button>
+                </div>
+            </div>
+         <!-- Books Section -->
+          <div class="book-container"id="booklist"></div>
+        </div>
+    </section>
+    <script src="../js/main.js"></script>
+    <script src="../js/books.js"></script>
+</body>
+</html>

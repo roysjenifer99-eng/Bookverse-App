@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookVerse</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <h1>📚 BookVerse</h1>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="reader.html">Reader</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+
+        <input type="text" id="searchInput" placeholder="🔍 Search Books...">
+
+        <div class="nav-icons">
+            <button id="themeToggle">🌙</button>
+            <div class="cart" onclick="openCart()">
+                🛒 <span id="cartcount">0</span>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-overlay">
+        <h2>📚 Welcome to BookVerse</h2>
+        <p id="heroQuote">📖 A reader lives a thousand lives before he dies.</p>
+        <button class="btn" onclick="window.location.href='books.html'">Explore Books</button>
+    </div>
+</section>
+
+<!-- Quote Strip -->
+<section class="quote-strip">
+    <p>Discover fiction, motivation, kids stories and more - all in one place.</p>
+</section>
+
+<!-- Reading Banner -->
+<section class="reading-banner">
+    <div class="banner-text">
+        <h2>Today's Reading Corner</h2>
+        <p>"Reading gives us someplace to go when we have to stay where we are."</p>
+        <a href="books.html" class="btn">Start Reading</a>
+    </div>
+
+    <div class="banner-boxes">
+        <div class="mini-box">📖 Fiction</div>
+        <div class="mini-box">✨ Motivation</div>
+        <div class="mini-box">🧒 Kids 👧</div>
+        <div class="mini-box">❤️ Romance 💕</div>
+    </div>
+</section>
+
+<!-- Featured Books -->
+<section class="featured">
+    <h2>Featured Books</h2>
+    <div id="featuredBooks" class="book-container">
+
+        <div class="book-card">
+            <img src="../assets/daughterofmen.jpg" alt="Daughter of Men">
+            <h3>Daughter of Men</h3>
+            <p>₹249</p>
+            <a href="books.html" class="view-btn">View Book</a>
+        </div>
+
+        <div class="book-card">
+            <img src="../assets/dreambeyond.jpg" alt="Dream Beyond">
+            <h3>Dream Beyond</h3>
+            <p>₹299</p>
+            <a href="books.html" class="view-btn">View Book</a>
+        </div>
+
+        <div class="book-card">
+            <img src="../assets/famillove.jpg" alt="Family Love">
+            <h3>Family Love</h3>
+            <p>₹399</p>
+            <a href="books.html" class="view-btn">View Book</a>
+        </div>
+
+        <div class="book-card">
+            <img src="../assets/thesecretgarden.jpg" alt="The Secret Garden">
+            <h3>The Secret Garden</h3>
+            <p>₹499</p>
+            <a href="books.html" class="view-btn">View Book</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- Categories -->
+<section class="categories">
+    <h2>Browse Categories</h2>
+
+    <div class="category-container">
+        <div class="category-card">
+            <h3>📖 Fiction 📝</h3>
+            <p>Explore creative stories filled with emotion, imagination, and memorable characters.</p>
+        </div>
+
+        <div class="category-card">
+            <h3>💡 Motivation ✨</h3>
+            <p>Build confidence, improve mindset, and stay inspired with positive reading.</p>
+        </div>
+
+        <div class="category-card">
+            <h3>🧒 Kids 👧</h3>
+            <p>Fun and colorful books for children with stories, joy, and simple learning.</p>
+        </div>
+
+        <div class="category-card">
+            <h3>❤️ Romance 💕</h3>
+            <p>Read heartwarming stories about love, care, hope and relationships.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="footer-content">
+
+        <div class="footer-about">
+            <h3>📚 BookVerse</h3>
+            <p>Discover amazing stories, knowledge and inspiration anytime, anywhere.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="reader.html">Reader</a>
+            <a href="cart.html">Cart</a>
+        </div>
+
+        <div class="footer-help">
+            <h4>Help</h4>
+            <a href="contact.html">Contact Us</a>
+            <a href="#">Support</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+    </div>
+
+    <p class="copyright">
+        &copy;2026 BookVerse | Built by Jenifer Roys. All Rights Reserved.
+    </p>
+</footer>
+
+<!-- JS (IMPORTANT ORDER) -->
+<script src="../js/books.js"></script>
+<script src="../js/home.js"></script>
+<script src="../js/main.js"></script>
+
+</body>
+</html>

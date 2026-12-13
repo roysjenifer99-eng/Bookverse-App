@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookVerse - Reader</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1>📚 BookVerse Reader</h1>
+        <a href="books.html">Back to Books</a>
+    </nav>
+    <section class="reader">
+        <h2 id="bookTitle">Reading Book</h2>
+        <p id="bookContent">Book content will appear here...</p>
+    </section>
+    <div class="reader-controls">
+        <button onclick="prevPage()"> 👈 Previous page</button>
+        <button onclick="increaseFont()">A+</button>
+        <button onclick="decreaseFont()">A-</button>
+        <button onclick="nextPage()">Next 👉</button>
+        <button onclick="toggleReadingMode()">🌙 Reading Mode</button>
+    </div>
+    <script src="../js/books.js"></script>
+    <script src="../js/reader.js"></script>
+    <script src="../js/main.js"></script>
+    
+</body>
+</html>
